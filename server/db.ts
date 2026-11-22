@@ -366,6 +366,18 @@ class DatabaseManager {
       await seedProjectCatalog('vercel-projects-showcase-v1', VERCEL_SHOWCASE_PROJECTS);
       await seedProjectCatalog('per-service-demo-templates-v1', SERVICE_TEMPLATE_PROJECTS);
 
+      // Remove only three catalog records created by the previous Vercel import
+      // that do not have a successful production deployment (READY).
+      // The IDs are reserved for this import; customer-created projects are untouched.
+      await client.query(
+        'DELETE FROM projects WHERE id = ANY($1::uuid[])',
+        [[
+          '20000000-0000-4000-8000-000000000002',
+          '20000000-0000-4000-8000-000000000003',
+          '20000000-0000-4000-8000-000000000008'
+        ]]
+      );
+
       // Do not seed invented profile details on a fresh database. The owner can
       // add real contact/profile information through the protected admin panel.
 
