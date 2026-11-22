@@ -462,21 +462,6 @@ export const VERCEL_SHOWCASE_PROJECTS: Project[] = [
     isTemplate: false,
     sortOrder: 107
   }),
-  makeCatalogProject(vercelProjectId(8), {
-    title: 'عيادة الأسنان — نسخة موقع وحجوزات',
-    slug: 'vercel-clinicdr-kis',
-    shortDescription: 'نسخة إضافية لمشروع موقع العيادة على Vercel.',
-    description: 'نسخة منفصلة مسجلة في Vercel لمشروع موقع عيادة؛ أُدرجت دون افتراض تفاصيل غير ظاهرة عن الميزات.',
-    category: 'booking',
-    technologies: ['React', 'TypeScript', 'Vercel'],
-    coverImage: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80',
-    liveUrl: 'https://clinicdr-kis.vercel.app/',
-    status: 'completed',
-    serviceId: '2b829e92-36fb-48a5-8be5-6132fb7a0002',
-    serviceTitle: 'أنظمة حجز المواعيد والخدمات',
-    isTemplate: false,
-    sortOrder: 108
-  }),
   makeCatalogProject(vercelProjectId(9), {
     title: 'عيادة كيس — نسخة تصميم طبي',
     slug: 'vercel-clinickisss',
