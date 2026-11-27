@@ -658,10 +658,10 @@ export const VERCEL_SHOWCASE_PROJECTS: Project[] = [
     sortOrder: 121
   }),
   makeCatalogProject(vercelProjectId(22), {
-    title: 'نورا — متجر العطور ومنتجات العناية الشخصية',
+    title: 'متجر توليب — العطور ومنتجات العناية الشخصية',
     slug: 'vercel-nora-store',
-    shortDescription: 'متجر إلكتروني لعرض العطور ومنتجات العناية الشخصية مع تجربة طلب سهلة عبر واتساب.',
-    description: 'متجر نورا للعطور ومنتجات العناية الشخصية. يعرض المنتجات والأقسام بتجربة متجاوبة، ويتيح للعميل إرسال طلبه والتواصل لإتمام تفاصيل الشراء والتوصيل.',
+    shortDescription: 'متجر توليب الإلكتروني للعطور ومنتجات العناية الشخصية مع تجربة طلب سهلة عبر واتساب.',
+    description: 'متجر توليب للعطور ومنتجات العناية الشخصية. يعرض المنتجات والأقسام بتجربة متجاوبة، ويتيح للعميل إرسال طلبه والتواصل لإتمام تفاصيل الشراء والتوصيل.',
     category: 'web',
     technologies: ['React', 'TypeScript', 'Neon PostgreSQL', 'WhatsApp Ordering', 'Vercel'],
     coverImage: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1200&q=80',
