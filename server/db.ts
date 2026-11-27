@@ -363,7 +363,7 @@ class DatabaseManager {
         );
       };
 
-      await seedProjectCatalog('vercel-projects-showcase-v1', VERCEL_SHOWCASE_PROJECTS);
+      await seedProjectCatalog('vercel-projects-showcase-v2', VERCEL_SHOWCASE_PROJECTS);
       await seedProjectCatalog('per-service-demo-templates-v1', SERVICE_TEMPLATE_PROJECTS);
 
       // Remove only three catalog records created by the previous Vercel import
